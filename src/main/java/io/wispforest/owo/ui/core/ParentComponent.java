@@ -157,6 +157,7 @@ public interface ParentComponent extends Component {
             }
 
             current.drawTooltip(context, mouseX, mouseY, partialTicks, delta);
+            context.draw();
             context.pop();
 
             break;
